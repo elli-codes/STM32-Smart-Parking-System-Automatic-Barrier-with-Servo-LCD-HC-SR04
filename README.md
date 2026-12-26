@@ -11,6 +11,9 @@ When all parking spaces are occupied, the barrier remains closed and the LCD dis
 
 Watch the video demonstration to see how the system detects vehicles, controls the barrier, and updates the available parking capacity.
 
+🖥️📽️YouTube video link:https://youtu.be/MxsXAVWJNxc?si=Lj1Xz46T_Le-cZLg
+
+
 ✨ Features
 
 Vehicle Detection: Detects approaching vehicles using the HC-SR04 ultrasonic sensor.
@@ -69,5 +72,5 @@ STM32 HAL Library
 
 Embedded C
 
-🖥️📽️YouTube video link:https://youtu.be/MxsXAVWJNxc?si=Lj1Xz46T_Le-cZLg
+
 
